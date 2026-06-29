@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="LingoLink.Contract/LingoLink.Contract.csproj" />
+  <Project Path="LingoLink.Domain/LingoLink.Domain.csproj" />
+  <Project Path="LingoLink.Infrastructure/LingoLink.Infrastructure.csproj" />
+  <Project Path="LingoLink.Services/LingoLink.Services.csproj" />
+  <Project Path="LingoLink.Web/LingoLink.Web.csproj" />
+</Solution>
